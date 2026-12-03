@@ -1,0 +1,6 @@
+{
+  "name": "Atlas Earth",
+  "description": "Interactive Planetary Exploration & Geospatial Intelligence Platform with real-time 3D Earth, NASA observations, USGS earthquakes, Open-Meteo climate, and orbital tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
